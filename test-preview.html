@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview SomosAvatar Chat</title>
+    <link rel="stylesheet" href="somosavatar-chat/assets/css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Mock WP Footer Output -->
+    <div id="somosavatar-chat-widget" class="sac-widget closed">
+        <div class="sac-header">
+            <div class="sac-header-info">
+                <span class="sac-avatar">🤖</span>
+                <div class="sac-title">
+                    <h3>Asistente SomosAvatar</h3>
+                    <span class="sac-status">En línea</span>
+                </div>
+            </div>
+            <button id="sac-close-btn" class="sac-icon-btn">&times;</button>
+        </div>
+        <div id="sac-messages" class="sac-messages">
+            <div class="sac-message bot">
+                <div class="sac-bubble">
+                    Hola, soy el asistente de SomosAvatarAI. ¿En qué puedo ayudarte hoy?
+                </div>
+            </div>
+        </div>
+        <div class="sac-input-area">
+            <input type="text" id="sac-input" placeholder="Escribe tu consulta..." autocomplete="off">
+            <button id="sac-send-btn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
+            </button>
+        </div>
+    </div>
+    <button id="sac-toggle-btn" class="sac-toggle-btn">
+        <span class="sac-toggle-icon">💬</span>
+    </button>
+
+    <script>
+        // Mock Data
+        var somosavatarChatData = {
+            webhookUrl: 'https://webhook.site/TEST_URL' // Mock URL
+        };
+    </script>
+    <script src="somosavatar-chat/assets/js/script.js"></script>
+
+</body>
+</html>
